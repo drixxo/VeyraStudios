@@ -97,21 +97,44 @@
       </div>
     </section>
 
-    <section class="contact section-pad" id="contact">
-      <div class="section-index">06 / HAVE A GOOD ONE IN MIND?</div>
-      <div class="contact-layout"><div><h2>Let’s make<br>something <em>matter.</em></h2><p>Have a project, a big idea, or just want to see what’s possible? Tell us a little about it.</p></div>
-        <form class="contact-form" id="contact-form">
-          <label>Your name<input name="name" placeholder="Name" required></label>
-          <label>Your email<input name="email" type="email" placeholder="you@company.com" required></label>
-          <label>What are you looking to create?<textarea name="message" rows="3" placeholder="Tell us about your project..." required></textarea></label>
-          <button class="button button-primary" type="submit">Send project inquiry <span>↗</span></button>
-          <p class="form-note" id="form-note">This opens your email app with your inquiry ready to send.</p>
-        </form>
-      </div>
-    </section>
-  </main>
+<section class="contact section-pad" id="contact">
+  <div class="section-index">06 / HAVE A GOOD ONE IN MIND?</div>
+  <div class="contact-layout">
+    <div>
+      <h2>Let’s make<br>something <em>matter.</em></h2>
+      <p>Have a project, a big idea, or just want to see what’s possible? Tell us a little about it.</p>
+    </div>
 
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">V<span>.</span></span><span class="brand-name">VEYRA<span>STUDIOS</span></span></a><span class="footer-center">DIGITAL EXPERIENCES. BUILT TO STAND OUT.</span><div><a href="mailto:hello@veyrastudios.net">HELLO@VEYRastudios.NET</a><span>© <span id="year"></span> VEYRA STUDIOS</span></div></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+    <form
+      class="contact-form"
+      id="contact-form"
+      action="https://formspree.io/f/mqpbnyng"
+      method="POST"
+    >
+      <input type="hidden" name="_subject" value="New VEYRA Studios Project Inquiry">
+
+      <label>
+        Your name
+        <input name="name" type="text" placeholder="Name" required>
+      </label>
+
+      <label>
+        Your email
+        <input name="email" type="email" placeholder="you@company.com" required>
+      </label>
+
+      <label>
+        What are you looking to create?
+        <textarea name="message" rows="3" placeholder="Tell us about your project..." required></textarea>
+      </label>
+
+      <button class="button button-primary" type="submit">
+        Send project inquiry <span>↗</span>
+      </button>
+
+      <p class="form-note" id="form-note">
+        Your inquiry will be sent directly to VEYRA Studios.
+      </p>
+    </form>
+  </div>
+</section>
